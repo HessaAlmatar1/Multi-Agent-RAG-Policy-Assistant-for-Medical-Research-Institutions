@@ -17,7 +17,7 @@ The sample policies specify two requirements. A complete answer should include b
 
 ## Installation and setup
 
-1. Download [SDAIA_Final_Project.ipynb](SDAIA_Final_Project.ipynb) and open it in [Google Colab](https://colab.research.google.com/) using **File ‚Üí Upload notebook**.
+1. Download [SDAIA_Final_Project.ipynb](SDAIA_Final_Project.ipynb) and open it in [Google Colab](https://colab.research.google.com/) using **File ‚Upload notebook**.
 2. Create an API key in the [Groq Console](https://console.groq.com/keys). In Colab, open **Secrets**, add `GROQ_API_KEY`, and enable notebook access. Keep the key out of the notebook and repository.
 
 
