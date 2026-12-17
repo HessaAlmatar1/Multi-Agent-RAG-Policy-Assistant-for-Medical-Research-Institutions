@@ -1,0 +1,9 @@
+﻿id,title,text
+SIM-01 §1,External Data Sharing,"Before sharing research data with an external university or third party, researchers must obtain written approval from the Demo Review Office."
+SIM-01 §2,Data Sharing Agreement,"For external data sharing, a signed Data Sharing Agreement must be completed before data transfer. The agreement must specify the permitted data fields."
+SIM-02 §1,Research Data Access,Researchers requesting access to research data must submit their project ID and requested access role to the Demo Access Desk.
+SIM-02 §2,Research Data Access Expiry,Research data access expires after 90 days unless renewed by the project lead.
+SIM-03 §1,Data Storage,Research data must be stored in the approved training workspace. Personal cloud storage services are prohibited.
+SIM-03 §2,Data Retention,Training research files must be retained for 12 months after project closure. Researchers must then request secure deletion.
+SIM-04 §1,Incident Reporting,A suspected data breach must be reported to the Demo Incident Desk within two hours of discovery.
+SIM-05 §1,AI Model Validation,"Before AI model validation, researchers must document the test dataset version and evaluation metrics in the demonstration register."
