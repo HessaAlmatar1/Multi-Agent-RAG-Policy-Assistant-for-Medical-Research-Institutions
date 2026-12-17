@@ -20,27 +20,26 @@ The sample policies specify two requirements. A complete answer should include b
 1. Download [SDAIA_Final_Project.ipynb](SDAIA_Final_Project.ipynb) and open it in [Google Colab](https://colab.research.google.com/) using **File ‚Upload notebook**.
 2. Create an API key in the [Groq Console](https://console.groq.com/keys). In Colab, open **Secrets**, add `GROQ_API_KEY`, and enable notebook access. Keep the key out of the notebook and repository.
 
-
-```
-
-## Architecture and workflow
+## Architecture and Workflow
 
 ```mermaid
 flowchart TD
-    Q[Staff question] --> M[Policy Manager]
+    Q[Staff Question] --> M[Policy Manager]
     M --> I[Intake Agent]
-    I -->|Invalid or blocked| S[Stop and explain]
+    I -->|Invalid or Blocked| S[Stop and Explain]
     I -->|Safe| R[Retrieval Agent]
-    P[Synthetic policy sections] --> T[TF-IDF index]
-    T --> R
-    R -->|No match| H[Suggest contacting the policy owner]
-    R -->|Relevant sections| D[Response Draft Agent]
-    D --> V[Review Agent]
-    V -->|Approved| A[Return answer and cited sources]
-    V -->|One revision allowed| D
-    V -->|Insufficient evidence or retry exhausted| H
-```
 
+    P[Synthetic Policy Sections] --> T[TF-IDF Index]
+    T --> R
+
+    R -->|No Match| H[Suggest Contacting the Policy Owner]
+    R -->|Relevant Sections| D[Response Draft Agent]
+
+    D --> V[Review Agent]
+    V -->|Approved| A[Return Answer and Cited Sources]
+    V -->|One Revision Allowed| D
+    V -->|Insufficient Evidence or Retry Exhausted| H
+```
 ### Agents and responsibilities
 
 | Agent | Role | Implementation |
