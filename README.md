@@ -1,4 +1,4 @@
-# Multi-Agent-RAG-Policy-Assistant-for-Medical-Research-Institutions
+# Multi-Agent RAG Policy Assistant for Medical Research Institutions
 A multi-agent AI assistant that uses Retrieval-Augmented Generation (RAG) to help researchers and employees access institutional policies through natural language queries. The system retrieves relevant policies, generates evidence-based responses, verifies accuracy, and applies security guardrails using synthetic policy data.
 
 ## Project overview
@@ -101,5 +101,5 @@ A passing status check measures routing. To assess answer quality, compare each 
 | `synthetic_policies.csv` | Optional dataset exported in Step 5.1 |
 
 
-This project was developed as part of the Advanced Agentic AI Systems Engineering course offered by https://github.com/SDAIAAcademy 
+This project was developed as part of the Advanced Agentic AI Systems Engineering course offered by SDAIA Academy https://github.com/SDAIAAcademy 
 
