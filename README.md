@@ -88,9 +88,6 @@ Step 17 compares the actual workflow status with the expected status for each ca
 | Parking fee, which has no matching policy | `NOT_FOUND` | 1 |
 | Research data access fee, which is absent from the relevant sections | `REFER` | 1 |
 
-The last two cases test different decisions. A parking question should stop at retrieval. An access fee question can retrieve the access policy, but the assistant should decline to invent a fee.
-
-A passing status check measures routing. To assess answer quality, compare each factual claim with its cited section and check for missing requirements. Use the two requirements in the opening example as a starting point.
 
 ## Project structure
 
