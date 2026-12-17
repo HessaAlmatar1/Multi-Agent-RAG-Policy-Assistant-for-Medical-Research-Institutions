@@ -93,7 +93,7 @@ Step 17 compares the actual workflow status with the expected status for each ca
 
 | File | Purpose |
 | --- | --- |
-| [SDAIA_Final_Project.ipynb](SDAIA_Final_Project.ipynb) | Main notebook with embedded data, agent definitions, tests, and interactive chat |
+| [SDAIA_Final_Project.ipynb](SDAIA_Final_Project.ipynb) | Main notebook |
 | `README.md` | Setup, architecture, and evaluation guide |
 | `synthetic_policies.csv` | Optional dataset exported in Step 5.1 |
 
