@@ -99,8 +99,7 @@ A passing status check measures routing. To assess answer quality, compare each 
 | [SDAIA_Final_Project.ipynb](SDAIA_Final_Project.ipynb) | Main notebook with embedded data, agent definitions, tests, and interactive chat |
 | `README.md` | Setup, architecture, and evaluation guide |
 | `synthetic_policies.csv` | Optional dataset exported in Step 5.1 |
-| `evaluation_results.csv` | Generated test questions, expected and actual statuses, pass flags, execution times, and attempt counts |
-| `run_log.json` | Manager event history exported in Step 19 |
+
 
 This project was developed as part of the Advanced Agentic AI Systems Engineering course offered by https://github.com/SDAIAAcademy 
 
