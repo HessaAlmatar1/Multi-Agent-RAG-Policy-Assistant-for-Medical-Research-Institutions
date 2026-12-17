@@ -19,7 +19,6 @@ The sample policies specify two requirements. A complete answer should include b
 
 1. Download [SDAIA_Final_Project.ipynb](SDAIA_Final_Project.ipynb) and open it in [Google Colab](https://colab.research.google.com/) using **File ‚Üí Upload notebook**.
 2. Create an API key in the [Groq Console](https://console.groq.com/keys). In Colab, open **Secrets**, add `GROQ_API_KEY`, and enable notebook access. Keep the key out of the notebook and repository.
-3. Run Steps 1‚Äì4.1 in order. Step 1 installs the Python dependencies. Step 4.1 sends a test request to Groq and should print `SUCCESS`.
 
 ## How to run
 
