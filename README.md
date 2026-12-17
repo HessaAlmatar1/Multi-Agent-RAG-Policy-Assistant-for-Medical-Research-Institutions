@@ -12,8 +12,8 @@ The sample policies specify two requirements. A complete answer should include b
 
 | Requirement | Supporting section |
 | --- | --- |
-| Obtain written approval from the Demo Review Office. | SIM-01 ¬ß1 ‚Äî External Data Sharing |
-| Sign a data sharing agreement that specifies the permitted data fields before transferring data. | SIM-01 ¬ß2 ‚Äî Data Sharing Agreement |
+| Obtain written approval from the Demo Review Office. | SIM-01 - B1 External Data Sharing |
+| Sign a data sharing agreement that specifies the permitted data fields before transferring data. | SIM-01 - B2 Data Sharing Agreement |
 
 ## Installation and setup
 
@@ -25,11 +25,11 @@ The sample policies specify two requirements. A complete answer should include b
 
 | Steps | What to do |
 | --- | --- |
-| 5‚Äì6 | Run Step 5 to create the sample data. Step 5.1 optionally saves and downloads the CSV. **Skip Step 5.2 when using the embedded data.** Continue to Step 6 to validate the dataset. |
-| 7‚Äì11 | Build the search index and run the agent examples. Inspect the retrieved sections, draft, and review decision. |
-| 12‚Äì16 | Initialize logging and orchestration. Step 14 runs the external sharing example. Step 15 displays logs. Step 16 asks when access expires. |
-| 17‚Äì17.2 | Run the eight evaluation cases, inspect the results table, and save the CSV. |
-| 18‚Äì19 | Ask interactive questions. Type `exit` to leave the chat, then run Step 19 to export the logs and evaluation results. Download both files from Colab before ending the session. |
+| 5 | Run Step 5 to create the sample data. Step 5.1 optionally saves and downloads the CSV. **Skip Step 5.2 when using the embedded data.** Continue to Step 6 to validate the dataset. |
+| 7| Build the search index and run the agent examples. Inspect the retrieved sections, draft, and review decision. |
+| 12 | Initialize logging and orchestration. Step 14 runs the external sharing example. Step 15 displays logs. Step 16 asks when access expires. |
+| 17 | Run the eight evaluation cases, inspect the results table, and save the CSV. |
+| 18 | Ask interactive questions. Type `exit` to leave the chat, then run Step 19 to export the logs and evaluation results. Download both files from Colab before ending the session. |
 
 For a single question after Step 14, run this in a new cell.
 
@@ -121,10 +121,5 @@ A passing status check measures routing. To assess answer quality, compare each 
 | `evaluation_results.csv` | Generated test questions, expected and actual statuses, pass flags, execution times, and attempt counts |
 | `run_log.json` | Manager event history exported in Step 19 |
 
-## Limitations and future improvements
-
-- Test bilingual Arabic and English embeddings on paraphrased questions that keyword search may miss.
-- Tune the retrieval threshold on labeled questions and measure whether the top three results contain every required section.
-- Compare the shared-model reviewer with independent human assessments of citation support and answer completeness.
-- Add automated tests for retrieval failures and retry exhaustion, and evaluate role-based access controls before considering institutional deployment.
+This project was developed as part of the Advanced Agentic AI Systems Engineering course offered by https://github.com/SDAIAAcademy 
 
