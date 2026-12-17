@@ -20,24 +20,7 @@ The sample policies specify two requirements. A complete answer should include b
 1. Download [SDAIA_Final_Project.ipynb](SDAIA_Final_Project.ipynb) and open it in [Google Colab](https://colab.research.google.com/) using **File ‚Üí Upload notebook**.
 2. Create an API key in the [Groq Console](https://console.groq.com/keys). In Colab, open **Secrets**, add `GROQ_API_KEY`, and enable notebook access. Keep the key out of the notebook and repository.
 
-## How to run
 
-| Steps | What to do |
-| --- | --- |
-| 5 | Run Step 5 to create the sample data. Step 5.1 optionally saves and downloads the CSV. **Skip Step 5.2 when using the embedded data.** Continue to Step 6 to validate the dataset. |
-| 7| Build the search index and run the agent examples. Inspect the retrieved sections, draft, and review decision. |
-| 12 | Initialize logging and orchestration. Step 14 runs the external sharing example. Step 15 displays logs. Step 16 asks when access expires. |
-| 17 | Run the eight evaluation cases, inspect the results table, and save the CSV. |
-| 18 | Ask interactive questions. Type `exit` to leave the chat, then run Step 19 to export the logs and evaluation results. Download both files from Colab before ending the session. |
-
-For a single question after Step 14, run this in a new cell.
-
-```python
-result = manager.process_question("When does research data access expire?")
-print(result["status"])
-print(result["answer"])
-for source in result["sources"]:
-    print(source["id"], source["title"])
 ```
 
 ## Architecture and workflow
